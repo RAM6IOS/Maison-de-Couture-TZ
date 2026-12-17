@@ -1,0 +1,398 @@
+<!DOCTYPE html><html lang="fr" dir="ltr"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Maison de Couture TZ — Accueil Mobile</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="c3e20ac487daada5===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'champagne': '#C8B18A',
+        'soft-beige': '#EAE3D6',
+        'neutral-gray': '#77777B',
+        'light-primary': '#0D0D0F',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#232325',
+        'light-on-primary-container': '#EAE3D6',
+        'light-secondary': '#6E5C3B',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#F8DFB5',
+        'light-on-secondary-container': '#3D2E11',
+        'light-tertiary': '#110C0C',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#272221',
+        'light-on-tertiary-container': '#EAE3D6',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FCF9F4',
+        'light-on-background': '#1C1C19',
+        'light-surface': '#FCF9F4',
+        'light-surface-dim': '#DCDAD5',
+        'light-surface-bright': '#FCF9F4',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F6F3EE',
+        'light-surface-container': '#F0EDE9',
+        'light-surface-container-high': '#EBE8E3',
+        'light-surface-container-highest': '#E5E2DD',
+        'light-on-surface': '#1C1C19',
+        'light-surface-variant': '#E3E2E6',
+        'light-on-surface-variant': '#46464A',
+        'light-outline': '#77777B',
+        'light-outline-variant': '#C7C6CA',
+        'light-inverse-surface': '#31302D',
+        'light-inverse-on-surface': '#F3F0EB',
+        'light-inverse-primary': '#C8C6C8',
+        'dark-primary': '#C8C6C8',
+        'dark-on-primary': '#303032',
+        'dark-primary-container': '#232325',
+        'dark-on-primary-container': '#EAE3D6',
+        'dark-secondary': '#DBC39B',
+        'dark-on-secondary': '#3D2E11',
+        'dark-secondary-container': '#574728',
+        'dark-on-secondary-container': '#F8DFB5',
+        'dark-tertiary': '#CEC4C2',
+        'dark-on-tertiary': '#352F2E',
+        'dark-tertiary-container': '#272221',
+        'dark-on-tertiary-container': '#EBE0DE',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#131411',
+        'dark-on-background': '#E5E2DD',
+        'dark-surface': '#131411',
+        'dark-surface-dim': '#131411',
+        'dark-surface-bright': '#3A3936',
+        'dark-surface-container-lowest': '#0E0E0C',
+        'dark-surface-container-low': '#1C1C19',
+        'dark-surface-container': '#20201D',
+        'dark-surface-container-high': '#2A2A27',
+        'dark-surface-container-highest': '#353532',
+        'dark-on-surface': '#E5E2DD',
+        'dark-surface-variant': '#46464A',
+        'dark-on-surface-variant': '#C7C6CA',
+        'dark-outline': '#919095',
+        'dark-outline-variant': '#46464A',
+        'dark-inverse-surface': '#E5E2DD',
+        'dark-inverse-on-surface': '#31302D',
+        'dark-inverse-primary': '#5F5E60',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'section-lg': '96px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Playfair"', 'sans-serif'],
+        'headline': ['"Playfair"', 'sans-serif'],
+        'title': ['"Alata"', 'sans-serif'],
+        'body': ['"Alata"', 'sans-serif'],
+        'label': ['"Alata"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '64px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'display-md': ['44px', { lineHeight: '52px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-md': ['28px', { lineHeight: '36px', letterSpacing: '0px', fontWeight: '500' }],
+        'headline-sm': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0.15px', fontWeight: '400' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0.15px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.5px', fontWeight: '400' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.75px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '300ms',
+        'surface-exit': '200ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair:wght@500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Alata&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Spline+Sans+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Arabic:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+    [dir="rtl"] body, [dir="rtl"] .font-headline, [dir="rtl"] .font-body { font-family: 'Noto Sans Arabic', sans-serif; }
+  </style>
+</head>
+<body class="min-h-screen bg-light-surface text-light-on-surface font-body antialiased flex flex-col">
+
+  <!-- MOBILE HEADER -->
+  <header class="sticky top-0 z-40 bg-light-surface border-b border-light-outline-variant">
+    <div class="px-gutter-md h-16 flex items-center justify-between gap-gutter-sm">
+      <a href="../homepage-mobile/HomepageMobile.html" class="flex items-center gap-gutter-sm">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrDH5hNhoLZmXJd81hSgAuFXcwWJ3ukU8DeIIXq-c90TJ8hnuapBC8Eno7X8Bqi-HpQeoxf3isr0cjQbWyB_SqeDhyJRpr5Dyu_UxJemT39GIU-5Dh3X4D1cLRjXLjzTs-W89dmIomBWDZA73VolwadT9v0CfTwoE3zACrmS2P1lBbMfZa-7t2QVfcYWL7RzfECJw6ODlh3apUHE2R5HAK9YiFgbjVtdxTUYhfrT177W8yrgtsssBkbhcqnn" alt="Logo Maison de Couture TZ" class="w-10 h-10 object-contain rounded-sm border border-light-outline-variant bg-light-surface-container-lowest" data-stitch-original-src="c47193161c4347aa===../../uploads/641045665_18063862289673768_783442875619-5f3e6c.jpg">
+        <div class="flex flex-col">
+          <span class="font-headline text-title-md text-light-on-surface leading-tight" data-design-text-token="title-md" data-i18n="brandName">Maison de Couture TZ</span>
+          <span class="font-body text-label-sm text-light-secondary" data-design-text-token="label-sm" data-i18n="brandLocation">Blida · Algérie</span>
+        </div>
+      </a>
+
+      <div class="flex items-center gap-gutter-xs">
+        <div class="inline-flex items-center rounded-full border border-light-outline-variant bg-light-surface-container-low p-gutter-xs" role="group" aria-label="Langue">
+          <button type="button" id="btn-fr" onclick="setLang(&#39;fr&#39;)" class="px-gutter-sm py-gutter-xs rounded-full bg-light-primary text-light-on-primary font-body text-label-sm" aria-pressed="true">FR</button>
+          <button type="button" id="btn-ar" onclick="setLang(&#39;ar&#39;)" class="px-gutter-sm py-gutter-xs rounded-full text-light-on-surface-variant font-body text-label-sm" aria-pressed="false">AR</button>
+        </div>
+        <button type="button" onclick="toggleMobileMenu()" aria-label="Ouvrir le menu" class="inline-flex items-center justify-center p-gutter-sm rounded-sm border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">menu</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- MOBILE DRAWER MENU -->
+    <nav id="mobile-menu" hidden aria-label="Menu mobile" class="bg-light-surface-container-low border-t border-light-outline-variant px-gutter-md py-gutter-md flex flex-col gap-gutter-sm">
+      <a href="../homepage-mobile/HomepageMobile.html" class="font-body text-label-lg text-light-primary py-gutter-xs" data-i18n="navHome">Accueil</a>
+      <a href="../nos-services/NosServices.html" class="font-body text-label-lg text-light-on-surface-variant py-gutter-xs" data-i18n="navServices">Nos Services</a>
+      <a href="../nos-realisations/NosRealisations.html" class="font-body text-label-lg text-light-on-surface-variant py-gutter-xs" data-i18n="navPortfolio">Nos Réalisations</a>
+      <a href="../processus-production/ProcessusProduction.html" class="font-body text-label-lg text-light-on-surface-variant py-gutter-xs" data-i18n="navProcess">Processus</a>
+      <a href="../a-propos/APropos.html" class="font-body text-label-lg text-light-on-surface-variant py-gutter-xs" data-i18n="navAbout">À Propos</a>
+      <a href="../contact/Contact.html" class="font-body text-label-lg text-light-on-surface-variant py-gutter-xs" data-i18n="navContact">Contact</a>
+      <a href="../demander-devis/DemanderDevis.html" class="mt-gutter-xs inline-flex items-center justify-center px-gutter-md py-gutter-sm rounded-sm bg-light-primary text-light-on-primary font-body text-label-lg" data-i18n="ctaQuote">Demander un devis</a>
+    </nav>
+  </header>
+
+  <main class="flex-1">
+
+    <!-- MOBILE HERO -->
+    <section class="bg-light-primary-container text-light-on-primary">
+      <div class="aspect-[16/10] w-full overflow-hidden">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrA05H1M2Sr1DQ05V_XBwWUGyF-9Xm6HumtTWIsYEqR3355U8mV_niJmUbcQVQHlJQk5-VCvBRZx8zsMjeXO_LicsOE12cEPRFV7SfY7cD3fbPYFynPUzBF5XHC1G110jyYCG_8fKT91s3-n0MemXTS0sZxlThpwu9Tp4iDRY_GtA5eU_4EoX9rUffUdhOysK5fuZ0BbrbVwZYD1GycXdLqhLRkg9QFf5JpKcA1r_S4G1sfOyiq93A" alt="Atelier de confection Maison de Couture TZ" class="w-full h-full object-cover" data-stitch-original-src="f1b54597e11ed7ae===../../images/hero_atelier.jpg">
+      </div>
+      <div class="px-gutter-md py-gutter-xl flex flex-col gap-gutter-md">
+        <span class="font-body text-label-sm text-champagne uppercase tracking-widest" data-design-text-token="label-sm" data-i18n="heroEyebrow">Atelier de Confection · Blida</span>
+        <h1 class="font-headline text-display-lg-mobile text-light-on-primary text-balance" data-design-text-token="display-lg-mobile" data-i18n="heroHeadline">
+          Votre vision, notre savoir-faire. Des collections confectionnées sur mesure.
+        </h1>
+        <p class="font-body text-body-md text-light-on-primary-container text-pretty" data-design-text-token="body-md" data-i18n="heroSubtitle">
+          Nous accompagnons les entrepreneurs, les marques de mode et les professionnels du textile dans la réalisation de leurs projets de confection.
+        </p>
+        <div class="flex flex-col gap-gutter-sm pt-gutter-xs">
+          <a href="../demander-devis/DemanderDevis.html" data-component-id="button-accent" data-component-type="button" data-component-variant="accent" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-md rounded-sm bg-champagne text-light-primary font-body text-label-lg">
+            <span data-design-text-token="label-lg" data-i18n="ctaQuote">Demander un devis</span>
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+          </a>
+          <a href="../processus-production/ProcessusProduction.html" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-md rounded-sm border border-champagne text-light-on-primary font-body text-label-lg">
+            <span data-design-text-token="label-lg" data-i18n="ctaDiscover">Découvrir notre savoir-faire</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- MOBILE INTRO -->
+    <section class="px-gutter-md py-gutter-xl bg-light-surface border-b border-light-outline-variant flex flex-col gap-gutter-sm">
+      <span class="font-body text-label-sm text-light-secondary uppercase tracking-widest" data-design-text-token="label-sm" data-i18n="introEyebrow">Partenaire B2B</span>
+      <h2 class="font-headline text-headline-lg-mobile text-light-on-surface" data-design-text-token="headline-lg-mobile" data-i18n="introTitle">
+        Confection sur commande pour marques et grossistes
+      </h2>
+      <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md" data-i18n="introText">
+        Maison de Couture TZ produit vos collections à Ouled Salama, Blida, selon vos modèles et spécifications. Nous ne sommes pas un magasin de détail.
+      </p>
+    </section>
+
+    <!-- MOBILE SEGMENTS -->
+    <section class="px-gutter-md py-gutter-xl bg-light-surface-container-low flex flex-col gap-gutter-md">
+      <h2 class="font-headline text-headline-lg-mobile text-light-on-surface" data-design-text-token="headline-lg-mobile" data-i18n="segmentsTitle">Nos Clients Cibles</h2>
+
+      <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded overflow-hidden flex flex-col">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrA0xltCnDVFM2Ar8ceffgM4Vp-qV5W6o4sUYonGrLAAsYBDTbM8wpnaSWabHf5UV8MaivDPf6zRyNrHng48Lhwp0_lAanNa5XhZRD7o1mSDLaUjqOae5KffrPuaknw_URnwIHZ7P0k304l1tKrobDQL0YloYZ2xW87d8nQYwqtKWJQEJH3n6sPlLylP-gsO2Mel6H9YObgekuMoMk2Nf4VmWzMwr4X-DYqptFqjuMafTh6qZnGJuujF3olj" alt="Nouvelles marques et entrepreneurs" class="w-full aspect-[16/9] object-cover" data-stitch-original-src="2d8fa99a5ba016f1===../../images/segment_emerging.jpg">
+        <div class="p-gutter-md flex flex-col gap-gutter-xs">
+          <span class="font-body text-label-sm text-light-secondary uppercase" data-design-text-token="label-sm" data-i18n="segALabel">Petites Quantités</span>
+          <h3 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg" data-i18n="segATitle">Nouvelles marques &amp; entrepreneurs</h3>
+          <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md" data-i18n="segADesc">
+            Vous lancez votre marque de vêtements ? Nous vous accompagnons dans la réalisation de vos premières collections.
+          </p>
+        </div>
+      </article>
+
+      <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded overflow-hidden flex flex-col">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrDmUGftXSpgKwVvBh4rbQpbxLnBFVykkJRoDJAaY4sA-KLDqcfOOboOkaac8uNgeRJL0svS4yqWiwp-bT8kT2uSg31mU6ZmFe9b0ZxZNrCQXHzpS7TjLT1_s2bT58h0TItMdjOZI2BZZeb4rAVRDKO8U61OpcM229u_1K1htMTa4X2rhkIhAka9jHAI2nvhkw7qHFXIfc_bOSIjxzEgJ-N7Ku88qJx0M-I6TJ0yEd4gE398o49WwMHf8LVwHQ" alt="Commerçants et grossistes" class="w-full aspect-[16/9] object-cover" data-stitch-original-src="037d96d3c0f4e01b===../../images/segment_wholesale.jpg">
+        <div class="p-gutter-md flex flex-col gap-gutter-xs">
+          <span class="font-body text-label-sm text-light-secondary uppercase" data-design-text-token="label-sm" data-i18n="segBLabel">Grandes Quantités</span>
+          <h3 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg" data-i18n="segBTitle">Commerçants &amp; grossistes</h3>
+          <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md" data-i18n="segBDesc">
+            Vous recherchez un partenaire de confection pour répondre à vos besoins de production en quantité ? Découvrez nos services.
+          </p>
+        </div>
+      </article>
+    </section>
+
+    <!-- MOBILE SERVICES QUICK LIST -->
+    <section class="px-gutter-md py-gutter-xl bg-light-surface border-t border-light-outline-variant flex flex-col gap-gutter-md">
+      <div class="flex items-center justify-between">
+        <h2 class="font-headline text-headline-lg-mobile text-light-on-surface" data-design-text-token="headline-lg-mobile" data-i18n="navServices">Nos Services</h2>
+        <a href="../nos-services/NosServices.html" class="font-body text-label-lg text-light-secondary" data-i18n="seeAll">Tout voir</a>
+      </div>
+
+      <div class="flex flex-col gap-gutter-sm">
+        <a href="../nos-services/NosServices.html" class="p-gutter-md bg-light-surface-container-low border border-light-outline-variant rounded flex items-center justify-between">
+          <span class="font-body text-title-md text-light-on-surface" data-design-text-token="title-md" data-i18n="srv1">Confection sur commande</span>
+          <span class="material-symbols-outlined text-title-md text-light-secondary" aria-hidden="true">chevron_right</span>
+        </a>
+        <a href="../nos-services/NosServices.html" class="p-gutter-md bg-light-surface-container-low border border-light-outline-variant rounded flex items-center justify-between">
+          <span class="font-body text-title-md text-light-on-surface" data-design-text-token="title-md" data-i18n="srv2">Production de collections</span>
+          <span class="material-symbols-outlined text-title-md text-light-secondary" aria-hidden="true">chevron_right</span>
+        </a>
+        <a href="../nos-services/NosServices.html" class="p-gutter-md bg-light-surface-container-low border border-light-outline-variant rounded flex items-center justify-between">
+          <span class="font-body text-title-md text-light-on-surface" data-design-text-token="title-md" data-i18n="srv3">Finitions &amp; contrôle qualité</span>
+          <span class="material-symbols-outlined text-title-md text-light-secondary" aria-hidden="true">chevron_right</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- MOBILE DIRECT CONTACT & QUOTE BAR -->
+    <section class="px-gutter-md py-gutter-xl bg-light-primary-container text-light-on-primary flex flex-col gap-gutter-md">
+      <h2 class="font-headline text-display-md-mobile text-light-on-primary" data-design-text-token="display-md-mobile" data-i18n="ctaBannerTitle">
+        Prêt à lancer votre production ?
+      </h2>
+      <p class="font-body text-body-md text-light-on-primary-container" data-design-text-token="body-md" data-i18n="ctaBannerDesc">
+        Ouled Salama, Blida · @maison_de_couture_tz
+      </p>
+      <a href="../demander-devis/DemanderDevis.html" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-md rounded-sm bg-champagne text-light-primary font-body text-label-lg">
+        <span data-design-text-token="label-lg" data-i18n="ctaQuote">Demander un devis</span>
+        <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+      </a>
+    </section>
+
+  </main>
+
+  <footer class="bg-light-surface-container border-t border-light-outline-variant px-gutter-md py-gutter-lg text-center flex flex-col gap-gutter-xs">
+    <span class="font-headline text-title-md text-light-on-surface">Maison de Couture TZ</span>
+    <span class="font-body text-label-sm text-light-on-surface-variant">Ouled Salama, Blida, Algérie · @maison_de_couture_tz</span>
+  </footer>
+
+  <script>
+    function toggleMobileMenu() {
+      const menu = document.getElementById('mobile-menu');
+      menu.hidden = !menu.hidden;
+    }
+
+    const translations = {
+      fr: {
+        brandName: "Maison de Couture TZ",
+        brandLocation: "Blida · Algérie",
+        navHome: "Accueil",
+        navServices: "Nos Services",
+        navPortfolio: "Nos Réalisations",
+        navProcess: "Processus",
+        navAbout: "À Propos",
+        navContact: "Contact",
+        ctaQuote: "Demander un devis",
+        ctaDiscover: "Découvrir notre savoir-faire",
+        heroEyebrow: "Atelier de Confection · Blida",
+        heroHeadline: "Votre vision, notre savoir-faire. Des collections confectionnées sur mesure.",
+        heroSubtitle: "Nous accompagnons les entrepreneurs, les marques de mode et les professionnels du textile dans la réalisation de leurs projets de confection.",
+        introEyebrow: "Partenaire B2B",
+        introTitle: "Confection sur commande pour marques et grossistes",
+        introText: "Maison de Couture TZ produit vos collections à Ouled Salama, Blida, selon vos modèles et spécifications. Nous ne sommes pas un magasin de détail.",
+        segmentsTitle: "Nos Clients Cibles",
+        segALabel: "Petites Quantités",
+        segATitle: "Nouvelles marques & entrepreneurs",
+        segADesc: "Vous lancez votre marque de vêtements ? Nous vous accompagnons dans la réalisation de vos premières collections.",
+        segBLabel: "Grandes Quantités",
+        segBTitle: "Commerçants & grossistes",
+        segBDesc: "Vous recherchez un partenaire de confection pour répondre à vos besoins de production en quantité ? Découvrez nos services.",
+        seeAll: "Tout voir",
+        srv1: "Confection sur commande",
+        srv2: "Production de collections",
+        srv3: "Finitions & contrôle qualité",
+        ctaBannerTitle: "Prêt à lancer votre production ?",
+        ctaBannerDesc: "Ouled Salama, Blida · @maison_de_couture_tz"
+      },
+      ar: {
+        brandName: "دار الخياطة TZ",
+        brandLocation: "البليدة · الجزائر",
+        navHome: "الرئيسية",
+        navServices: "خدماتنا",
+        navPortfolio: "أعمالنا",
+        navProcess: "مسار الإنتاج",
+        navAbout: "من نحن",
+        navContact: "اتصل بنا",
+        ctaQuote: "اطلب عرض سعر",
+        ctaDiscover: "اكتشف خبرتنا",
+        heroEyebrow: "ورشة خياطة وإنتاج · البليدة",
+        heroHeadline: "من تصميمك إلى منتج جاهز، نرافقك في صناعة مجموعتك.",
+        heroSubtitle: "نرافق رواد الأعمال، علامات الأزياء ومحترفي النسيج في تجسيد مشاريع الخياطة والإنتاج حسب الطلب.",
+        introEyebrow: "شريك للمحترفين",
+        introTitle: "إنتاج حسب الطلب للعلامات وتجار الجملة",
+        introText: "دار الخياطة TZ تنتج تشكيلاتك في أولاد سلامة، البليدة، وفق نماذجك ومواصفاتك. نحن لسنا متجراً للبيع بالتجزئة.",
+        segmentsTitle: "عملاؤنا المستهدفون",
+        segALabel: "كميات صغيرة",
+        segATitle: "العلامات الناشئة ورواد الأعمال",
+        segADesc: "هل تطلق علامتك التجارية للملابس؟ نرافقك في تنفيذ مجموعاتك الأولى.",
+        segBLabel: "كميات كبيرة",
+        segBTitle: "التجار وتجار الجملة",
+        segBDesc: "هل تبحث عن شريك خياطة لتلبية احتياجاتك من الإنتاج الكمي؟ اكتشف خدماتنا.",
+        seeAll: "عرض الكل",
+        srv1: "الخياطة حسب الطلب",
+        srv2: "إنتاج التشكيلات",
+        srv3: "التشطيب ومراقبة الجودة",
+        ctaBannerTitle: "مستعد لإطلاق إنتاجك؟",
+        ctaBannerDesc: "أولاد سلامة، البليدة · @maison_de_couture_tz"
+      }
+    };
+
+    function setLang(lang) {
+      document.documentElement.lang = lang;
+      document.documentElement.dir = lang === 'ar' ? 'rtl' : 'ltr';
+      const dict = translations[lang];
+      document.querySelectorAll('[data-i18n]').forEach(el => {
+        const key = el.getAttribute('data-i18n');
+        if (dict[key]) el.textContent = dict[key];
+      });
+      const btnFr = document.getElementById('btn-fr');
+      const btnAr = document.getElementById('btn-ar');
+      if (lang === 'ar') {
+        btnAr.classList.add('bg-light-primary', 'text-light-on-primary');
+        btnAr.setAttribute('aria-pressed', 'true');
+        btnFr.classList.remove('bg-light-primary', 'text-light-on-primary');
+        btnFr.setAttribute('aria-pressed', 'false');
+      } else {
+        btnFr.classList.add('bg-light-primary', 'text-light-on-primary');
+        btnFr.setAttribute('aria-pressed', 'true');
+        btnAr.classList.remove('bg-light-primary', 'text-light-on-primary');
+        btnAr.setAttribute('aria-pressed', 'false');
+      }
+    }
+  </script>
+
+
+</body></html>

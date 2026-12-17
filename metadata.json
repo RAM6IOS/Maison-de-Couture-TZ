@@ -1,0 +1,6 @@
+{
+  "name": "Maison de Couture TZ",
+  "description": "Atelier de confection et de production de vêtements sur commande à Ouled Salama, Blida — séries limitées et grandes quantités pour marques et grossistes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
